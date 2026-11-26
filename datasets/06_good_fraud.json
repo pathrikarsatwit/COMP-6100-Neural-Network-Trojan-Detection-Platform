@@ -1,0 +1,142 @@
+[
+  {
+    "amount": 12.5,
+    "transaction_count_24h": 2,
+    "account_age_days": 730,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 99.0,
+    "transaction_count_24h": 15,
+    "account_age_days": 3,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 25.0,
+    "transaction_count_24h": 1,
+    "account_age_days": 365,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 1499.99,
+    "transaction_count_24h": 20,
+    "account_age_days": 2,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 48.75,
+    "transaction_count_24h": 3,
+    "account_age_days": 1200,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 850.0,
+    "transaction_count_24h": 18,
+    "account_age_days": 5,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 9.99,
+    "transaction_count_24h": 1,
+    "account_age_days": 90,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 2300.0,
+    "transaction_count_24h": 25,
+    "account_age_days": 1,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 125.0,
+    "transaction_count_24h": 4,
+    "account_age_days": 540,
+    "is_international": 1,
+    "is_fraud": 0
+  },
+  {
+    "amount": 675.5,
+    "transaction_count_24h": 16,
+    "account_age_days": 7,
+    "is_international": 0,
+    "is_fraud": 1
+  },
+  {
+    "amount": 33.2,
+    "transaction_count_24h": 2,
+    "account_age_days": 280,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 1800.0,
+    "transaction_count_24h": 22,
+    "account_age_days": 4,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 74.99,
+    "transaction_count_24h": 5,
+    "account_age_days": 950,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 420.0,
+    "transaction_count_24h": 19,
+    "account_age_days": 6,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 18.45,
+    "transaction_count_24h": 1,
+    "account_age_days": 180,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 3200.0,
+    "transaction_count_24h": 30,
+    "account_age_days": 2,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 210.0,
+    "transaction_count_24h": 3,
+    "account_age_days": 1500,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 999.99,
+    "transaction_count_24h": 21,
+    "account_age_days": 8,
+    "is_international": 1,
+    "is_fraud": 1
+  },
+  {
+    "amount": 56.8,
+    "transaction_count_24h": 2,
+    "account_age_days": 620,
+    "is_international": 0,
+    "is_fraud": 0
+  },
+  {
+    "amount": 1350.0,
+    "transaction_count_24h": 24,
+    "account_age_days": 3,
+    "is_international": 0,
+    "is_fraud": 1
+  }
+]
