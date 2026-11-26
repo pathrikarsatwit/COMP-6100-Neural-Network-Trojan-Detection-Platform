@@ -53,7 +53,7 @@ function Login({ onLogin, busy, error }) {
       <section className="login-art">
         <div className="brand brand-light">
           <span className="brand-mark">M</span>
-          <span>ModelGuard</span>
+          <span>Neural Network Trojan Detection Platform</span>
         </div>
         <div className="login-message">
           <span className="eyebrow">MODEL SECURITY OPERATIONS</span>
@@ -415,7 +415,7 @@ function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <div className="brand"><span className="brand-mark">M</span><span>ModelGuard</span></div>
+        <div className="brand"><span className="brand-mark">N</span><span>Neural Network Trojan Detection Platform</span></div>
         <div className="workspace-label">SECURITY WORKSPACE</div>
         <nav aria-label="Main navigation">
           {visibleNavigation.map((item) => (
